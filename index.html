@@ -1,13 +1,478 @@
 <!doctype html>
-<html lang="ru">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Le subjonctif · Французский язык</title>
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css">
-<header><a href="#"><i></i> Le subjonctif</a><span id="score"></span></header>
-<main></main>
-<footer><span id="storage"></span><button id="reset">Сбросить прогресс</button></footer>
-<script src="data.js"></script>
-<script src="app.js"></script>
-</html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:,"><title>Le Subjonctif · Французская грамматика</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;width:min(1080px,93%);background:#faf9f5;color:#21203c;font:17px/1.5 system-ui,sans-serif}
+button,summary{font:inherit;color:inherit;cursor:pointer;font-weight:650}button{border:none;background:white;border-radius:15px;min-height:46px;padding:10px 18px;transition:transform .15s,box-shadow .15s}
+button:hover:not(:disabled),summary:hover{transform:translateY(-2px);box-shadow:0 4px 0 #211e3b22}
+button:focus-visible,summary:focus-visible{outline:3px solid #6638ca;outline-offset:3px}
+header,.row,nav,.grid,.brand,article{display:flex;align-items:center;gap:14px}header,.row{justify-content:space-between;flex-wrap:wrap}
+header{margin:19px 0}.brand{font-weight:770;font-size:18px;gap:9px}.brand i{background:#24213f;color:#ffd567;width:40px;height:40px;border-radius:13px;font:italic bold 30px Georgia;text-align:center}
+#levels{background:#eeece7;border-radius:17px;padding:4px}#levels button{background:transparent;font-size:15px;min-width:76px}#levels .on,.cta{background:#292444;color:white}
+#meter{font-size:14px;font-weight:650}progress{display:block;width:145px;height:10px;accent-color:#6852c7;margin-top:3px}
+.hero{background:#dcd4ff;border-radius:28px;position:relative;overflow:hidden;padding:32px 4%;isolation:isolate}
+.hero svg{position:absolute;height:100%;right:0;bottom:0;z-index:-1}
+h1,h2,h3,p{margin:0}h1{font:normal clamp(48px,6.6vw,86px)/1.17 Georgia;letter-spacing:-.055em;margin:4px 0 11px}h1 em{font-weight:400}
+small,.tag{font-size:13px;font-weight:750;letter-spacing:.08em;text-transform:uppercase}.tag{color:#5943ad}
+nav{margin:20px 0 30px}nav button{flex:1;display:flex;align-items:center;gap:13px;text-align:left;padding:19px;border-radius:20px;font-size:20px;border:2px solid transparent}
+nav svg{width:34px;height:34px}nav button:after{content:'↗';margin-left:auto}nav .on{border-color:#25223f;box-shadow:0 4px #25223f}nav .on:after{content:'↓'}
+.mint,nav button:first-child{background:#94e5cd}.gold,nav button:nth-child(2){background:#ffda80}.pink,nav button:last-child{background:#ffb5c6}
+main{padding:0 1%}h2{font-size:clamp(25px,3vw,34px);line-height:1.16;letter-spacing:-.03em;margin:7px 0 12px}
+h3{font-size:21px;line-height:1.3}p{max-width:82ch;margin:9px 0}
+.grid{align-items:stretch;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:18px 0}
+.box,details,article{background:white;border:1px solid #e4e1db;border-radius:21px;padding:23px}
+.box{margin:15px 0}.grid .box{margin:0}.a{background:#e2f6ef}.b{background:#eee9ff}
+.fr{font:normal 25px/1.4 Georgia;overflow-wrap:anywhere;margin:9px 0}mark{color:#3f2789;background:#d9ceff;font-weight:bold;border-radius:6px;padding:1px 4px}.a mark{background:#abebd6;color:#134e43}
+details{margin:12px 0;padding:0}summary{list-style:none;padding:18px 21px;min-height:58px;border-radius:20px}summary::-webkit-details-marker{display:none}summary:after{content:'+';float:right;font-size:22px;line-height:1}details[open]>summary:after{content:'−'}details[open]>summary{background:#eeebff}
+.inside{padding:18px}.table{overflow:auto;margin:15px 0}table{width:100%;border-collapse:collapse;font-size:16px;text-align:left}td,th{padding:12px;border-bottom:1px solid #e7e5ef}th{background:#f4f2fb}td[lang]{font:20px Georgia}td:first-child{font-weight:650}
+.minor{font-size:15px;color:#54516b}.line{background:#efeafc;padding:12px 15px;border-radius:12px}
+article{align-items:flex-start;flex-direction:column;gap:8px}article button{margin-top:auto}article:nth-child(2){background:#fff1cc}article:nth-child(3){background:#e6f9f3}
+.choices{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}.choices button,.outline{border:1.5px solid #aaa3cb}.choices button{font-size:19px;flex:auto}
+.good{background:#ccf4e3;color:#114b38}.bad{background:#ffe0de;color:#842336}#feedback:not(:empty){border-radius:16px;padding:17px;margin:14px 0}
+.story{font:21px/2 Georgia;margin:15px 0}.story button{margin:3px;font:17px system-ui;background:#eeeaff;padding:6px 12px}.story .current{background:#352968;color:white}.story .solved{background:#c9efdf}
+footer{text-align:center;font-size:14px;color:#5a566b;padding:32px 0}
+@media(max-width:900px){.hero svg{right:-70px;height:86%}nav button{font-size:17px;gap:7px;padding:13px}.brand{font-size:15px}}
+@media(max-width:740px){body{font-size:16px}.hero{padding:20px 17px 95px}.hero svg{height:109px;right:0}.hero p{margin:2px 0}.grid{grid-template-columns:1fr}#levels{order:3;display:flex;width:100%}#levels button{flex:1;padding:8px}header{gap:10px;margin:12px 0}#meter{font-size:12px}progress{width:100px}nav{display:grid;gap:9px;margin:14px 0 23px}nav button{padding:10px 16px;gap:13px;border-radius:15px}nav svg{width:27px;height:27px}.box,.inside,article{padding:16px}.fr{font-size:22px}summary{padding:16px 13px}td,th{padding:9px}.examples tr{display:block;padding:9px 0;border-bottom:1px solid #eee}.examples td{display:block;border:none;padding:3px}.examples thead{display:none}.brand i{width:32px;height:34px;font-size:25px}small,.tag{font-size:12px}}
+#back{position:sticky;top:6px;z-index:5;display:block;margin:0 0 12px;background:#282444;color:white;box-shadow:0 2px 6px #27203d30}
+#back:disabled{background:#e8e5f1;color:#615c72;cursor:default}
+nav{margin-bottom:16px}
+.alert,.examples tr:has(.contrast){color:#982033;background:#fff0ee}
+.alert{padding:14px 18px;border-left:5px solid #ca3442;border-radius:12px;margin:14px 0}
+.contrast{display:block;font:750 15px system-ui;margin-bottom:6px;text-decoration:underline}
+.examples tr:has(.contrast) mark{color:#8e1329;background:#ffd0d0}
+del{color:#a5162e;text-decoration-thickness:2px}
+#feedback.good:has(.pair){background:#f8f8fc;color:#252240}
+.pair .box{padding:15px}.pair .fr{font-size:22px}
+.compare table{table-layout:fixed}.compare th:first-child{width:24%}
+.compare td,.compare th{padding:9px 5px;text-align:center;overflow-wrap:anywhere}
+.compare td:nth-child(2){background:#ddf7ee}.compare td:nth-child(3){background:#eee9ff}
+.compare tr.focus td{font-weight:bold;box-shadow:inset 0 -3px #5744af}
+.build details[open]>summary{background:#ffdf89}
+.build .tag{color:#854000}.build td{white-space:nowrap}
+.root,.end{font-weight:700;border-radius:5px;padding:1px 2px}
+.root{background:#ffdf76;color:#503400}.end{background:#c2f4e3;color:#144737}
+.alt{background:#ffd0ad;color:#772d07}
+.recipe{background:#fff5d5;border-radius:16px;padding:18px;font-size:19px}
+.recipe p{margin:5px 0}.diagram{display:flex;align-items:end;gap:14px;flex-wrap:wrap;font:26px Georgia;margin:18px 0 24px}
+.diagram span{text-align:center}.diagram small{display:block;font:650 15px system-ui;letter-spacing:0;text-transform:none;margin-bottom:9px}
+.diagram .root{border-top:3px solid #a36900;border-radius:10px 10px 3px 3px}
+#feedback,main .minor{scroll-margin-top:65px}
+@media(max-width:740px){.diagram{font-size:21px;gap:7px}.diagram small{font-size:13px}.compare th{font-size:14px}.compare td[lang]{font-size:17px}.compare .table{margin-inline:-10px}.build .inside{padding:12px}.recipe{font-size:17px;padding:12px}}
+</style>
+<header><div class="brand"><i>fr</i>Грамматика</div><div id="levels"></div><div id="meter"></div></header>
+<div class="hero"><small>Французский язык &nbsp; / &nbsp; <span id="level"></span></small>
+<h1 lang="fr">Le <em>Subjonctif</em></h1><p id="subtitle"></p>
+<svg viewBox="0 0 440 222" aria-hidden="true">
+<defs><pattern id="win" width="31" height="44" patternUnits="userSpaceOnUse"><path fill="#302b55" d="M8 5h12v24H8z"/><path stroke="#fff6d5" d="M14 5v24M8 15h12"/><path stroke="#25213e" stroke-width="3" d="M5 30h18"/></pattern></defs>
+<circle cx="281" cy="99" r="80" fill="#ffda76"/>
+<path fill="#fffdf2" d="M49 103q6-15 25-11q13-34 40-7q25-4 30 18M295 57q7-15 22-11q17-32 40-4q24-2 28 15"/>
+<path fill="#a397e8" d="M0 222l55-62h32v-14h26v23h71v-34h47v28h48v-24h50v83"/>
+<g fill="#282444"><path fill-rule="evenodd" d="M210 15h3q2 110 75 207h-31q-45-83-91 0h-32q72-97 76-207M211 83l-12 58h24zM195 154l-13 26h59l-14-26z"/><path d="M189 139h45v7h-45zM166 178h90v8h-90zM205 40h13v6h-13z"/></g>
+<path stroke="#292444" stroke-width="3" fill="none" d="M174 216q37-65 76 0M195 155l32 23m0-23l-32 23M98 41q9-2 13 6q1-8 12-10M132 60q8-2 12 5q2-7 11-8"/>
+<path fill="#ff9d87" d="M296 128h100v94H296z"/><path fill="#fff4d8" d="M370 92h80v130h-80z"/>
+<path fill="#36315a" d="M287 133l21-42h64l18 42M361 95l20-36h64v36"/><path fill="#38315a" d="M320 75h10v23h-10zM408 35h13v33h-13z"/>
+<path fill="url(#win)" d="M296 133h74v89h-74zM370 95h70v127h-70z"/>
+<path fill="#367868" d="M24 222q-3-30 26-28q8-51 45-27q34-4 29 30q28 1 32 25M244 222q1-35 33-29q9-49 42-19q21 1 19 24q28 0 34 24"/>
+<path fill="#91dfb9" d="M0 222q2-21 27-16q14-34 41-9q28-8 36 25M289 222q7-26 30-17q35-40 56 1q26-9 36 16"/>
+</svg></div>
+<nav></nav><button id="back" onclick="previous()" disabled>← Назад</button><main></main><footer></footer>
+<script>
+const $=s=>document.querySelector(s)
+const levels=['A2','B1','B2/C1']
+const rules=[
+[
+`Сомнение и неуверенность|После douter que и ne pas être sûr que используйте subjonctif.
+douter que · сомневаться|Je doute qu’il [vienne] ce soir.|Сомневаюсь, что он придёт вечером.
+ne pas être sûr que · не быть уверенным|Je ne suis pas sûr qu’elle [ait] le temps.|Не уверен, что у неё есть время.
+ne pas être certaine que · не быть уверенной|Je ne suis pas certaine qu’il [soit] libre.|Я не уверена, что он свободен.
+savoir que · знать|Je sais qu’il [est] libre.|Я знаю, что он свободен.|i`,
+`Необходимость и требование|Если вы указываете, кто должен действовать, используйте <b>il faut que + подлежащее + subjonctif</b>.
+il faut que · нужно|Il faut que tu [partes].|Тебе пора уходить.
+il est nécessaire que · необходимо|Il est nécessaire que vous [soyez] là.|Необходимо, чтобы вы были там.
+il est obligatoire que · обязательно|Il est obligatoire que chacun [ait] un badge.|У каждого обязательно должен быть пропуск.
+exiger que · требовать|On exige que je [fasse] un test.|От меня требуют пройти тест.`,
+`Совет и предложение|Говорящий предлагает действие другому человеку или всей группе. Выполнит ли кто-то совет, пока неизвестно.
+proposer que · предлагать|Je propose qu’on [prenne] le bus.|Предлагаю поехать на автобусе.
+suggérer que · предлагать|Je suggère que tu [lises] ce livre.|Предлагаю тебе прочитать эту книгу.
+il vaut mieux que · лучше бы|Il vaut mieux que vous [partiez] tôt.|Вам лучше выехать пораньше.
+il serait bon que · хорошо бы|Il serait bon que tu [dormes] un peu.|Тебе хорошо бы немного поспать.`,
+`Чувства и желания|Событие может быть реальным. Важна реакция на него или желание, чтобы оно произошло.
+être content que · радоваться|Je suis contente que tu [sois] ici.|Я рада, что ты здесь.
+être triste que · грустить|Je suis triste que tu [partes].|Мне грустно, что ты уезжаешь.
+vouloir que · хотеть|Je veux que tu [viennes].|Я хочу, чтобы ты пришёл.
+aimer que · любить, когда|J’aime que tu me [lises] des histoires.|Я люблю, когда ты читаешь мне рассказы.
+souhaiter que · желать|Je souhaite que tout [aille] bien.|Желаю, чтобы всё прошло хорошо.`,
+`Союзы цели и времени|<b>Запомните союзы, которые требуют subjonctif.</b>
+pour que · чтобы|Je parle lentement pour que tu [comprennes].|Я говорю медленно, чтобы ты понял.
+afin que · для того чтобы|J’écris afin que vous [ayez] mon adresse.|Я пишу, чтобы у вас был мой адрес.
+jusqu’à ce que · пока не|J’attends jusqu’à ce que le bus [soit] là.|Я жду, пока не приедет автобус.`],
+[
+`Возможность, вероятность и надежда|В утвердительной фразе espérer и il est probable обычно вводят indicatif. Возможность и низкую вероятность выражаем с subjonctif.
+il est possible que · возможно|Il est possible qu’il [pleuve].|Возможно, пойдёт дождь.
+il est probable que · вероятно|Il est probable qu’il [pleuvra].|Вероятно, пойдёт дождь.|i
+il est peu probable que · маловероятно|Il est peu probable qu’on [puisse] sortir.|Вряд ли мы сможем выйти.
+espérer que · надеяться|J’espère que tu [viendras].|Надеюсь, ты придёшь.|i`,
+`Просьба и смена действующего лица|С одним действующим лицом после vouloir используйте инфинитив. С разными — que и subjonctif. Просьбу можно передать двумя способами.
+vouloir + infinitif · хотеть|Je veux [partir].|Я хочу уехать.|f
+vouloir que · хотеть, чтобы|Je veux que tu [partes].|Я хочу, чтобы ты уехал.
+demander à quelqu’un de · просить кого-то|Je lui demande de [venir].|Я прошу его прийти.|f
+demander que · просить, чтобы|Je demande qu’il [vienne].|Я прошу, чтобы он пришёл.`,
+`Уступка и условие|Bien que вводит уступку с subjonctif. Même si в этом значении сочетается с indicatif. Условие с à condition que требует subjonctif.
+bien que · хотя|Bien qu’il [soit] tard, on continue.|Хотя уже поздно, мы продолжаем.
+même si · даже если|Même si tu [es] loin, on peut se parler.|Даже если ты далеко, мы можем поговорить.|i
+à condition que · при условии, что|Je viens à condition que tu [conduises].|Я приеду, если за рулём будешь ты.
+sans que · без того чтобы|Il sort sans qu’on le [voie].|Он выходит незаметно для всех.`,
+`До, после и завершённое действие|Avant que вводит действие, которое ещё впереди. После après que в нормативной речи употребляется indicatif. Для уже завершившегося действия после выражения чувства используйте subjonctif passé.
+avant que · прежде чем|Appelle avant que je [parte].|Позвони до моего отъезда.
+après que · после того как|Je suis sorti après qu’il [a appelé].|Я вышел после его звонка.|i
+regretter que · сожалеть|Je regrette que tu [aies raté] le train.|Жаль, что ты опоздал на поезд.
+être ravi que · очень радоваться|Je suis ravie qu’elle [soit arrivée].|Я очень рада, что она приехала.`],
+[
+`Смысл меняет наклонение|Различайте сомнение и догадку, сообщение и распоряжение. Выбор зависит от смысла глагола в данной реплике.
+douter que · сомневаться|Je doute qu’il [ait] les chiffres.|Сомневаюсь, что у него есть цифры.
+se douter que · догадываться|Je me doute qu’il [a] les chiffres.|Я догадываюсь, что у него есть цифры.|i
+dire que · сообщить|Dis-lui que je [fais] le montage.|Скажи ей, что монтаж делаю я.|i
+dire que · распорядиться|Dis-lui qu’elle [fasse] le montage.|Передай ей, пусть она сделает монтаж.`,
+`Известный объект или критерий поиска|Indicatif описывает конкретного человека или подтверждённое свойство. Subjonctif помогает задать критерий поиска или передать личную оценку. После le seul и превосходной степени возможны оба наклонения в зависимости от смысла.
+connaître quelqu’un qui · знать того, кто|Je connais quelqu’un qui [sait] coder.|Я знаю человека, который умеет программировать.|i
+chercher quelqu’un qui · искать того, кто бы|Je cherche quelqu’un qui [sache] coder, si possible.|Ищу кого-нибудь, кто умел бы программировать, если это возможно.
+le seul qui · единственный, кто|C’est le seul qui [puisse] nous aider, à mon avis.|По-моему, только он мог бы нам помочь.
+le meilleur que · лучший из тех, что|C’est le meilleur film que j’[aie vu] cette année.|Это лучший фильм из тех, что я видел в этом году.`,
+`Результат или цель|De sorte que с indicatif сообщает о результате. С subjonctif союз вводит намерение. Слишком высокая или достаточная степень с pour que тоже требует subjonctif.
+de sorte que · так что|Il a ralenti, de sorte que tous [ont pu] suivre.|Он замедлил шаг, так что все смогли за ним поспеть.|i
+de sorte que · так, чтобы|Ralentis de sorte que chacun [puisse] suivre.|Замедли шаг, чтобы все успевали.
+trop… pour que · слишком…, чтобы|Il est trop tard pour qu’on [puisse] réserver.|Уже слишком поздно, чтобы можно было забронировать.
+assez… pour que · достаточно…, чтобы|Parlez assez fort pour que tous vous [entendent].|Говорите достаточно громко, чтобы все вас слышали.`,
+`Уступка, исключение и ne explétif|После à moins que, avant que и de peur que в письменной речи бывает необязательное ne без отрицательного смысла. Сравните с ne… pas. Quoi que означает «что бы ни», quoique — «хотя».
+à moins que · если только не|On sort, à moins qu’il ne [pleuve].|Мы выйдем, если только не пойдёт дождь.
+de peur que · из опасения, что|Je me tais de peur qu’il ne [comprenne].|Молчу из опасения, что он поймёт.
+avoir peur que · бояться|J’ai peur qu’il ne [comprenne] pas.|Боюсь, что он не поймёт.
+quoi que · что бы ни|Quoi que tu [fasses], préviens-moi.|Что бы ты ни делал, предупреди меня.
+quoique · хотя|Quoiqu’il [soit] tard, elle travaille.|Хотя уже поздно, она работает.`]]
+const verbs=`parler parl
+finir finiss
+attendre attend
+lire lis
+partir part
+écrire écriv
+étudier étudi
+rire ri
+choisir choisiss
+venir vienn ven
+tenir tienn ten
+prendre prenn pren
+comprendre comprenn compren
+apprendre apprenn appren
+boire boiv buv
+devoir doiv dev
+recevoir reçoiv recev
+mourir meur mour
+voir voi voy
+croire croi croy
+envoyer envoi envoy
+acheter achèt achet
+appeler appell appel
+préférer préfèr préfér
+apercevoir aperçoiv apercev
+être sois sois soit soyons soyez soient
+avoir aie aies ait ayons ayez aient
+aller aille ailles aille allions alliez aillent
+vouloir veuille veuilles veuille voulions vouliez veuillent
+faire fasse fasses fasse fassions fassiez fassent
+savoir sache saches sache sachions sachiez sachent
+pouvoir puisse puisses puisse puissions puissiez puissent
+valoir vaille vailles vaille valions valiez vaillent
+falloir — — faille — — —
+pleuvoir — — pleuve — — —`.split('\n').map(s=>s.split(' '))
+const endings=['e','es','e','ions','iez','ent']
+const people=['je','tu','il','nous','vous','ils']
+const stem=(v,i)=>[3,4].includes(i)&&v[2]||v[1]
+const form=(v,i)=>v.length===7?v[i+1]:stem(v,i)+endings[i]
+const blocks=['Наклонение','Форма глагола','Исключения','Итоговый текст']
+const names=['Подготовка к пикнику','Вечер короткого метра','Обсуждение городского проекта']
+const stories=[
+`Samedi, on organise un pique-nique. Je sais que le parc [est/soit/i] ouvert. Je veux que tu [viennes/viens/v] avec nous. Il faut que chacun [fasse/fait/n] un plat. Je propose que nous [prenions/prennions/s] du pain. Je suis contente que tu [aies/as/e] un grand sac. Je doute que tout [tienne/tient/d] dans le mien. Je sais que vous [avez/ayez/i] des vélos. Il vaut mieux que vous [partiez/partez/c] tôt. Je vous envoie le plan pour que vous [sachiez/savez/p] où aller. J’attends ici jusqu’à ce que vous [soyez/êtes/t] devant le parc. Je veux qu’on [aille/va/v] près du lac. Il faut que nous [choisissions/choisissons/n] une table. Je vois que les enfants [sont/soient/i] déjà là. Je propose qu’ils [fassent/font/c] une salade. Je coupe le pain pour que tu [puisses/peux/p] préparer les sandwichs. Je suis contente que tout le monde [soit/est/e] là. On reste parce qu’il [fait/fasse/i] beau. Je suggère que nous [buvions/boivions/s] un jus. Il faut que chacun [prenne/prend/n] ses affaires avant de partir. Je souhaite qu’on [refasse/refait/v] ça bientôt !`,
+`Vendredi, notre association organise une projection. J’espère que la salle [sera/soit/h] pleine. Il est possible que le réalisateur [vienne/vient/o]. Je lui demande de [confirmer/confirme/f] sa visite. Bien que nous [ayons/avons/b] peu de temps, je veux que nous [préparions/préparons/v] un débat. Je suis ravie que deux bénévoles [aient accepté/ont accepté/e] de nous aider. Même si la salle [est/soit/m] petite, il faut que nous [fassions/faisons/n] un essai. Je branche le micro avant que les invités [arrivent/arriveront/t]. Je baisse la musique pour que tout le monde [puisse/peut/p] m’entendre. Il est peu probable qu’on [ait/a/o] du retard. Je vois que le public [attend/attende/i] dehors. On peut ouvrir à condition que vous [restiez/restez/b] à l’entrée. Le réalisateur arrive sans que personne le [voie/voit/b]. Je suis contente qu’il [soit venu/est venu/e]. Il veut [présenter/présente/f] son film. Il propose que le public [puisse poser/peut poser/c] des questions après la séance. J’attends jusqu’à ce que le silence [se fasse/se fait/t]. Je suis sûre que tout [ira/aille/i] bien. Que le spectacle [soit/est/q] à la hauteur !`,
+`La mairie veut que le quartier [devienne/devient/v] plus calme. Je me doute que le projet [est/soit/i] coûteux. Je doute pourtant que le budget [suffise/suffit/d]. Nous cherchons un partenaire qui [puisse/peut/o] avancer les fonds, si toutefois il en existe un. Je connais une association qui [sait/sache/i] monter ce type de dossier. Bien que ses membres [aient/ont/b] peu de temps, ils acceptent à condition que nous [prenions/prenons/b] en charge l’enquête. Il faut agir avant que la mairie ne [rende/rend/t] son avis. Nous simplifions le questionnaire de sorte que chacun [puisse/peut/p] répondre en deux minutes. Le lien a circulé, de sorte que nous [avons reçu/ayons reçu/r] cent réponses hier. Je suis ravie que les commerçants [aient participé/ont participé/e]. Quoi que nous [fassions/faisons/b], certains resteront sceptiques. Le plan est trop vague pour que je le [défende/défends/p] tel quel. Je demande qu’on [revoie/revoit/n] les accès. Le comité accepte, à moins que cela ne [fasse/fait/b] grimper les coûts. Même si le délai [est/soit/m] court, je souhaite que chacun [ait/a/v] son mot à dire. Je diffuse le dossier de peur qu’on ne [perde/perd/b] du temps. Il est probable que le conseil [votera/vote/h] demain. Pourvu que les élus [soient/sont/q] au rendez-vous !`]
+
+const why={i:'Здесь сообщают факт или выражают уверенность. Нужен indicatif.',v:'Выражено желание относительно другого действующего лица. Нужен subjonctif.',n:'Необходимость или требование после que передаём через subjonctif.',s:'Для nous берём основу формы nous в présent и добавляем -ions.',e:'После выражения чувства нужен subjonctif. Для завершённого действия используйте вспомогательный глагол в subjonctif и причастие.',d:'Douter que выражает сомнение и требует subjonctif.',c:'Предложение или совет с que требует subjonctif. Проверьте также лицо и число.',p:'Здесь pour que или de sorte que вводит цель либо предполагаемый результат. Нужен subjonctif.',t:'После avant que и jusqu’à ce que ставим subjonctif.',h:'В утвердительной фразе после espérer или il est probable ожидаемое событие здесь стоит в futur simple.',o:'Действие или существование подходящего человека представлено как возможность. Нужен subjonctif.',f:'Здесь нужен инфинитив после vouloir с одним субъектом или demander à quelqu’un de.',b:'Эта конструкция требует subjonctif. Начните с союза и проверьте, кто выполняет действие.',m:'Даже при уступке после même si нужен indicatif.',r:'De sorte que вводит уже достигнутый результат. Нужен indicatif.',q:'Независимый subjonctif выражает пожелание или призыв.'}
+const groups=rules.map(list=>list.map(section=>{
+ const [head,...lines]=section.split('\n')
+ return [...head.split('|'),lines.map(line=>line.split('|'))]
+}))
+const gaps=stories.map(t=>[...t.matchAll(/\[([^\]]+)\]/g)].map(m=>m[1].split('/')))
+const labels=['Объяснение','Образование','Практика']
+const icons=['M3 5Q8 3 12 7Q16 3 21 5V20Q16 18 12 21Q8 18 3 20ZM12 7V21','M3 3H10V10H3ZM14 14H21V21H14ZM3 14H10V21H3ZM17 2V10M13 6H21','M4 13L9 18L20 6M3 6H9M3 21H21']
+const key='fr.subjonctif.1'
+let data={level:0,done:{},miss:{}},saved=true
+try{let obj=JSON.parse(localStorage.getItem(key));if(obj?.done&&obj.miss&&levels[obj.level])data=obj}catch{saved=false}
+let L=data.level,section=0,mode=-1,index=0,queue=[],answered=false
+function save(){
+ data.level=L
+ try{localStorage.setItem(key,JSON.stringify(data))}catch{saved=false}
+ $('footer').textContent=saved?'Прогресс хранится только в этом браузере.':'Сохранение недоступно. Можно заниматься до закрытия страницы.'
+}
+const button=(title,fn,cls='cta')=>`<button class="${cls}" onclick="${fn}">${title}</button>`
+const mark=s=>s.replace('[','<mark>').replace(']','</mark>')
+const clean=s=>s.replace(/[\[\]]/g,'')
+function table(headers,rows,cls=''){
+ return `<div class="table"><table class="${cls}"><thead><tr>${headers.map(h=>'<th>'+h+'</th>').join('')}</tr></thead><tbody>${rows.map(r=>'<tr>'+r.map((v,i)=>'<td '+(cls&&i!==1?'':'lang="fr"')+'>'+v+'</td>').join('')+'</tr>').join('')}</tbody></table></div>`
+}
+const panel=(title,body,open=false)=>`<details ${open?'open':''}><summary>${title}</summary><div class="inside">${body}</div></details>`
+const train=(m,label='К упражнениям')=>button(label+' →','start('+m+')')
+const intro=[
+['Je sais qu’il [est] ici.','Я знаю, что он здесь.','Je suis contente qu’il [soit] ici.','Я рада, что он здесь.','Он здесь в обоих случаях. Сначала мы сообщаем факт, затем выражаем радость по этому поводу. Именно выражение перед que подсказывает выбор.'],
+['J’espère qu’il [viendra].','Надеюсь, он придёт.','Je souhaite qu’il [vienne].','Я хочу, чтобы он пришёл.','Надежда и желание близки по смыслу. Запоминайте сочетание целиком. В утвердительной фразе espérer que обычно требует indicatif, а souhaiter que — subjonctif.'],
+['Je me doute qu’il [a] raison.','Я догадываюсь, что он прав.','Je doute qu’il [ait] raison.','Сомневаюсь, что он прав.','Местоимение me меняет смысл. Se douter означает, что вы предполагаете нечто вероятным. С douter вы ставите утверждение под сомнение.']]
+function theory(){
+ let [a,b,c,d,h]=intro[L]
+ return `<span class="tag">Шаг 01 · ${levels[L]}</span><h2>${['Зачем нужен subjonctif?','Надежда или желание?','Что меняет одно местоимение?'][L]}</h2>
+ <p>${L?'Сравните две фразы. Обратите внимание на выражение перед que.':'Наклонение показывает, как вы представляете действие. Сравните две фразы об одном и том же человеке.'}</p>
+ <div class="grid">${[[a,b],[c,d]].map(([f,r],i)=>`<div class="box ${i?'b':'a'}"><small>${i?'Subjonctif · сослагательное':'Indicatif · изъявительное'}</small><div class="fr" lang="fr">${mark(f)}</div>${r}</div>`).join('')}</div>
+ <p>${h}</p><div class="row box"><strong>Определите наклонение в примерах</strong>${train(0,'Попробовать')}</div>
+ <h2>${['Пять случаев употребления','Как выбрать конструкцию','Оттенки смысла'][L]}</h2>
+ ${groups[L].map(([title,hint,rows],i)=>panel((i+1)+' · '+title,`<p>${hint}</p>`+(!L&&i===1?necessity:'')+table(['Выражение','Пример','Перевод'],rows.map(([t,f,r,k])=>[k?'<span class="contrast">Не subjonctif · '+(k==='i'?'Indicatif':'Infinitif')+'</span>'+t:t,mark(f),r]),'examples')+train(0),i===0)).join('')}
+ ${panel('Кто выполняет действие?',`<p><b>Важный момент</b></p><div class="alert">Если оба действия выполняет <b><u>один человек</u></b>, после vouloir нужен инфинитив.<p lang="fr"><del>Je veux que je parte.</del></p><b>Так в этом примере не говорят.</b><p lang="fr"><b>Je veux partir.</b> — Я хочу уйти.</p></div><p>Если действуют <b>разные люди</b>, используйте que и subjonctif.</p>${table(['Кто действует','Пример','Перевод'],[['я → я','Je veux partir.','Я хочу уйти.'],['я → ты','Je veux que tu partes.','Я хочу, чтобы ты ушёл.'],['мы → мы','Nous voulons rester.','Мы хотим остаться.'],['мы → вы','Nous voulons que vous restiez.','Мы хотим, чтобы вы остались.']],'examples')}`)}
+ ${button('Как образовать форму →','go(1)')}`
+}
+const necessity='<div class="alert"><b>Без указания лица · инфинитив</b><p class="fr">Il faut <u>partir</u>.</p>Нужно уходить.</div>'
+const translations='говорить|заканчивать|ждать|читать|уходить|писать|изучать|смеяться|выбирать|приходить|держать|брать|понимать|учить|пить|быть должным|получать|умирать|видеть|верить|отправлять|покупать|звать, звонить|предпочитать|замечать|быть|иметь|идти, ехать|хотеть|делать|знать, уметь|мочь|стоить|быть необходимым|идти (о дожде)|защищать, запрещать'.split('|')
+const meaning=v=>translations[verbs.indexOf(v)]
+const indicatives={
+ venir:'viens viens vient venons venez viennent',
+ avoir:'ai as a avons avez ont',
+ être:'suis es est sommes êtes sont',
+ partir:'pars pars part partons partez partent',
+ faire:'fais fais fait faisons faites font',
+ prendre:'prends prends prend prenons prenez prennent',
+ lire:'lis lis lit lisons lisez lisent',
+ dormir:'dors dors dort dormons dormez dorment',
+ aller:'vais vas va allons allez vont',
+ comprendre:'comprends comprends comprend comprenons comprenez comprennent'
+}
+const pairs=[
+ ['venir',2,'Je sais qu’il [vient] ce soir.','Я знаю, что он придёт сегодня вечером.'],
+ ['avoir',2,'Je suis sûr qu’elle [a] le temps.','Я уверен, что у неё есть время.'],
+ ['être',2,'Je sais qu’il [est] libre.','Я знаю, что он свободен.'],
+ ['être',2,'Je ne suis pas certaine qu’il [soit] libre.','Я не уверена, что он свободен.'],
+ ['partir',1,'Je sais que tu [pars].','Я знаю, что ты уходишь.'],
+ ['être',4,'Je sais que vous [êtes] là.','Я знаю, что вы там.'],
+ ['avoir',2,'Je vois que chacun [a] un badge.','Я вижу, что у каждого есть пропуск.'],
+ ['faire',0,'Je dis que je [fais] un test.','Я говорю, что прохожу тест.'],
+ ['prendre',2,'Je sais qu’on [prend] le bus.','Я знаю, что мы едем на автобусе.'],
+ ['lire',1,'Je sais que tu [lis] ce livre.','Я знаю, что ты читаешь эту книгу.'],
+ ['partir',4,'Je sais que vous [partez] tôt.','Я знаю, что вы уезжаете рано.'],
+ ['dormir',1,'Je sais que tu [dors] un peu.','Я знаю, что ты немного спишь.'],
+ ['être',1,'Je sais que tu [es] ici.','Я знаю, что ты здесь.'],
+ ['partir',1,'Je sais que tu [pars].','Я знаю, что ты уезжаешь.'],
+ ['venir',1,'Je sais que tu [viens].','Я знаю, что ты придёшь.'],
+ ['lire',1,'Je sais que tu me [lis] des histoires.','Я знаю, что ты читаешь мне рассказы.'],
+ ['aller',2,'Je vois que tout [va] bien.','Я вижу, что всё идёт хорошо.'],
+ ['comprendre',1,'Je vois que tu [comprends].','Я вижу, что ты понимаешь.'],
+ ['avoir',4,'Je sais que vous [avez] mon adresse.','Я знаю, что у вас есть мой адрес.'],
+ ['être',2,'Je vois que le bus [est] là.','Я вижу, что автобус уже здесь.']
+]
+function comparison(i){
+ const [name,person,example,translation]=pairs[i]
+ const [expr,f,r,k]=groups[0].flatMap(g=>g[2])[i]
+ const v=verbs.find(v=>v[0]===name)
+ const present=indicatives[name].split(' ')
+ const examples=[[example,translation],[f,r]]
+ if(k)examples.reverse()
+ const caption=i<4?'Сравните уверенность и сомнение':'Сравните две фразы'
+ const rows=people.map((p,j)=>[j===2?'il / elle':j===5?'ils / elles':p,present[j],form(v,j)])
+ return `<h3 style="color:#136444">Верно!</h3><p><b>${expr}</b></p>
+ <h3>${caption}</h3>
+ <div class="grid pair">${examples.map(([fr,ru],n)=>`<div class="box ${n?'b':'a'}"><small>${n?'Subjonctif':'Indicatif'}</small><p class="fr" lang="fr">${mark(fr)}</p>${ru}</div>`).join('')}</div>
+ ${i<4?'<p>Je sais que и je suis sûr que передают уверенность. После них ставим <b>indicatif</b>.</p><p>Je doute que и je ne suis pas sûr que выражают сомнение. Здесь нужен <b>subjonctif</b>.</p>':'<p>'+groups[0].find(g=>g[2].some(row=>row[1]===f))[1]+'</p>'}
+ ${i===4?necessity:''}
+ <div class="compare"><h3>${name} · ${meaning(v)}</h3>
+ ${table(['Лицо','Indicatif<br>présent','Subjonctif<br>présent'],rows).replace('<tr><td lang="fr">'+rows[person][0]+'</td>','<tr class="focus"><td lang="fr">'+rows[person][0]+'</td>')}</div>`
+}
+function forms(){
+ const conjugate=list=>table(['Infinitif','je','tu','il / elle','nous','vous','ils / elles'],list.map(v=>[v[0]+'<br><span class="minor" lang="ru">'+meaning(v)+'</span>',...people.map((_,i)=>v.length===7?form(v,i):'<span class="root '+(v[2]&&[3,4].includes(i)?'alt':'')+'">'+stem(v,i)+'</span><span class="end">'+endings[i]+'</span>')]))
+ function group(title,indices,info,person){
+ const list=indices.map(i=>verbs[i]),v=list[0],base=v[1]
+ return panel(title,`<p>${info}</p><div class="diagram">
+ <span><small>Présent</small>ils <b class="root">${base}</b><del>ent</del></span> →
+ <span><small>Основа</small><b class="root">${base}</b></span> →
+ <span><small>Subjonctif</small>que ${people[person]} <b class="root">${base}</b><b class="end">${endings[person]}</b></span></div>
+ ${conjugate(list)}${train(1)}`,person===1)
+ }
+ return `<div class="build"><span class="tag">Шаг 02 · Все уровни</span><h2>Как образовать subjonctif présent</h2>
+ <div class="recipe"><p><b>1. Возьмите форму ils</b> в présent de l’indicatif.</p>
+ <p><b>2. Уберите <del>-ent</del>.</b> Останется <span class="root">основа</span>.</p>
+ <p><b>3. Добавьте <span class="end">окончание</span></b> для нужного лица.</p>
+ <p lang="fr">je <b>-e</b> · tu <b>-es</b> · il <b>-e</b> · nous <b>-ions</b> · vous <b>-iez</b> · ils <b>-ent</b></p></div>
+ <p>Начните с глаголов с одной основой. Для nous и vous у некоторых глаголов основа меняется.</p>
+ ${group('1-я группа · parler',[0,6],'Глаголы на <b>-er</b>, кроме aller. У parler формы je, tu, il и ils совпадают с indicatif. В étudiions и étudiiez сохраняйте обе i.',1)}
+ ${group('2-я группа · finir',[1,8],'У этих глаголов инфинитив оканчивается на <b>-ir</b>, а форма nous в présent — на <b>-issons</b>. Сохраните -iss- в основе.',3)}
+ ${group('3-я группа · attendre, partir, lire',[2,4,3,5,7,35,36],'У этой группы разные инфинитивы. Смотрите на форму <b>ils</b>. У défendre получаем ils défendent → défend- → qu’il défende. В riions и riiez сохраняйте обе i.',4)}
+ ${panel('Две основы · venir, prendre и другие',`<div class="alert"><b>Важно! У этих глаголов меняется основа.</b><p>Проверьте отдельно формы <u>nous</u> и <u>vous</u>.</p></div>
+ <div class="grid"><div class="recipe"><b>je · tu · il · ils</b><p>Уберите -ent у формы ils.</p>ils <b class="root">vienn</b><del>ent</del> → que je <b class="root">vienn</b>e<p>ils <b class="root">prenn</b><del>ent</del> → que je <b class="root">prenn</b>e</p></div>
+ <div class="recipe"><b>nous · vous</b><p>Уберите -ons у формы nous.</p>nous <b class="root alt">ven</b><del>ons</del> → que nous <b class="root alt">ven</b>ions<p>nous <b class="root alt">pren</b><del>ons</del> → que nous <b class="root alt">pren</b>ions</p></div></div>
+ ${conjugate(verbs.slice(9,25))}${train(1)}`)}
+ ${panel('Исключения и особые формы',`<h3>Особые окончания</h3>${conjugate(verbs.slice(25,27))}
+ <h3>Две особые основы</h3>${conjugate([verbs[27],verbs[28],verbs[32]])}
+ <h3>Одна особая основа</h3>${conjugate(verbs.slice(29,32))}
+ <h3>Безличные формы</h3>${conjugate(verbs.slice(33,35))}
+ <p>Falloir употребляется только с il. Для pleuvoir приведена форма для погоды. В переносном смысле возможно множественное число — que les critiques pleuvent.</p>
+ <p>Производные обычно следуют той же модели. Например, refaire → que je refasse, devenir → que je devienne, équivaloir → que cela équivaille. Особый случай — se prévaloir → que je me prévale.</p>${train(2)}`)}
+ ${panel('Subjonctif passé',`<p>Если действие уже завершилось к моменту реакции, поставьте avoir или être в subjonctif présent и добавьте participe passé. Вспомогательный глагол и согласование выбирайте так же, как в passé composé.</p>
+ ${table(['Форма','Пример','Перевод'],[['avoir','Je suis ravi que tu aies réussi.','Я рад, что у тебя получилось.'],['être','Je suis ravi qu’elle soit venue.','Я рад, что она пришла.'],['avoir','Je regrette que vous ayez attendu.','Сожалею, что вам пришлось ждать.'],['être','Je regrette qu’ils soient partis.','Жаль, что они ушли.']],'examples')}${train(3)}`)}${button('Перейти к практике →','go(2)')}</div>`
+}
+const contexts=[
+['tu parles moins vite','nous finissions à midi','vous attendiez ici','il lise le message','tu partes tôt','elle écrive son nom','nous choisissions un jour','il vienne demain','nous prenions le bus','vous buviez un peu d’eau','tu comprennes la question','ils appellent un taxi'],
+['nous étudiions le dossier','vous riiez un peu','ils tiennent leur promesse','vous veniez à pied','nous apprenions le texte','elle reçoive le lien','vous voyiez le résultat','il achète les billets','nous envoyions le plan','elle prenne la parole','ils choisissent un titre','nous écrivions ensemble'],
+['vous croyiez à ce projet','nous recevions leur accord','ils aperçoivent la sortie','nous comprenions leurs réserves','il tienne compte des délais','vous appreniez à négocier','nous voyions les risques','ils préfèrent attendre','nous appelions un spécialiste','elle défende son idée','vous envoyiez une copie','nous prenions du recul'],
+['tu sois là','il ait un vélo','nous allions au parc','tu veuilles venir','elle fasse une pause','vous sachiez lire ce plan','je puisse entrer','ça vaille le prix','il faille réserver','il pleuve demain'],
+['nous soyons disponibles','vous ayez le choix','ils aillent au cinéma','elle veuille participer','nous fassions un essai','tu saches répondre','vous puissiez rester','ça vaille le détour','il faille partir tôt','il pleuve ce soir'],
+['vous soyez avertis','ils aient gain de cause','tu ailles au bout du projet','nous voulions négocier','vous fassiez appel','ils sachent convaincre','nous puissions témoigner','ces tableaux vaillent une fortune','il faille tout reprendre','il pleuve à nouveau']]
+const keys=[
+'0 1 2 3 4 5 8 9 11 14 12 22','6 7 10 9 13 16 18 21 20 11 8 5','19 16 24 12 10 13 18 23 22 35 20 11',
+...Array(3).fill('25 26 27 28 29 30 31 32 33 34')]
+verbs.push(['défendre','défend'],['dormir','dorm'])
+translations.push('спать')
+function questions(l,m){
+ if(!m)return groups[l].flatMap(([title,hint,rows])=>rows.map(([expr,f,r,k])=>{
+ let correct=k==='i'?'Indicatif':k==='f'?'Infinitif':'Subjonctif'
+ return [mark(f),correct,['Indicatif','Subjonctif',...(l===1?['Infinitif']:[])],expr+'. '+hint+' '+(k==='f'?'Здесь у глагола нет личного окончания.':('В этой фразе '+f.split('[')[1].split(']')[0]+' — '+correct+'.')),clean(f)+' — '+r]}))
+ if(m===3){
+ let n=0
+ const sentences=stories[l].replace(/\[[^\]]+\]/g,()=>'{'+n+++'}').split(/(?<=[.!?]) /)
+ return gaps[l].map(([a,b,k],i)=>{
+ const context=sentences.find(t=>t.includes('{'+i+'}'))
+ const phrase=value=>context.replace(/\{(\d+)\}/g,(_,j)=>+j===i?value:'…')
+ return ['№ '+(i+1)+' · '+phrase('<mark>…</mark>'),a,[a,b],why[k],phrase(a)]
+ })
+}
+ let n=l+(m===2?3:0)
+ return contexts[n].map((s,j)=>{
+ let v=verbs[+keys[n].split(' ')[j]],parts=s.split(' '),at=s.startsWith('ces ')?2:1,correct=parts[at]
+ let i=people.indexOf(({elle:'il',ça:'il',ces:'ils'})[parts[0]]||parts[0])
+ if(form(v,i)!==correct)throw Error(s)
+ let lead=j===8&&m===2?'Je crains qu’':j===9&&m===2?'Je doute qu’':(['il','ils','elle'].includes(parts[0])?'Il faut qu’':'Il faut que ')
+ if(m===2&&j===3)lead='Je suis ravi que '
+ if(m===2&&j===7)lead='Je doute que '
+ let other=[...new Set([form(v,(i+1)%6),form(v,(i+3)%6),form(v,1),v[0],v[0].slice(0,-2)+'es'])].filter(x=>x!==correct&&x!=='—')
+ if(v.length===3)other.unshift(v[[3,4].includes(i)?1:2]+endings[i])
+ let hint=v.length===7?'Для '+parts.slice(0,at).join(' ')+' нужна форма '+correct+' от '+v[0]+'. '+['У être особые окончания. Сравните sois, soit, soyons, soyez, soient.','У avoir в единственном числе aie, aies, ait, во множественном ayons, ayez, aient.','У aller основа all- для nous и vous, в остальных лицах aill-.','У vouloir основа voul- для nous и vous, в остальных лицах veuill-.','У faire во всех лицах основа fass-.','У savoir во всех лицах основа sach-.','У pouvoir во всех лицах основа puiss-.','У valoir для nous и vous основа val-, в остальных лицах vaill-.','Falloir употребляется только в третьем лице единственного числа.','О погоде говорим с безличным il.'][j]:'Основа '+stem(v,i)+'- от '+([3,4].includes(i)?'nous':'ils')+' и окончание -'+endings[i]+'.'
+ parts[at]='<mark>…</mark>'
+ return [lead+parts.join(' ')+'. ('+v[0]+')',correct,[correct,...other.slice(0,2)],hint,lead+s+'.']
+ })
+}
+
+const id=(m,i)=>[L,m,i].join('-')
+function count(m,field='done'){return questions(L,m).filter((_,i)=>data[field][id(m,i)]).length}
+function meter(){
+ const total=blocks.reduce((a,_,m)=>a+questions(L,m).length,0),done=blocks.reduce((a,_,m)=>a+count(m),0)
+ $('#meter').innerHTML=`Решено · ${done} из ${total}<progress aria-label="Прогресс" max="${total}" value="${done}"></progress>`
+ save()
+}
+function practice(){
+ return `<span class="tag">Шаг 03 · ${levels[L]}</span><h2>Практика</h2><div class="grid">${blocks.map((name,m)=>{
+ let total=questions(L,m).length,num=count(m),miss=count(m,'miss')
+ return `<article><small>0${m+1} &nbsp; / &nbsp; Решено ${num} из ${total}</small><h3>${name}</h3><p>${['Определите наклонение выделенной формы.'+(L===1?' Отличите её от инфинитива.':''),'Выберите основу и окончание для указанного лица.','Вспомните особые формы десяти глаголов.',names[L]+' · 20 пропусков'][m]}</p><div class="row">${train(m,num===total?'Пройти заново':num?'Продолжить':'Начать')}${miss?button('Ошибки · '+miss,'start('+m+',true)','outline'):''}</div></article>`
+ }).join('')}</div>`
+}
+const trail=[]
+function remember(){
+ const main=$('main')
+ if(!main.children.length)return
+ trail.push({L,section,mode,index,queue:[...queue],answered,html:main.innerHTML,y:scrollY,
+ offsets:[...main.querySelectorAll('.table')].map(t=>t.scrollLeft)})
+ if(trail.length>100)trail.shift()
+ $('#back').disabled=false
+}
+function previous(){
+ const last=trail.pop()
+ if(!last)return
+ render(last.section,last.L,false)
+ ;({mode,index,queue,answered}=last)
+ if(mode!==-1||section!==2) $("main").innerHTML=last.html
+ document.querySelectorAll('main .table').forEach((t,i)=>t.scrollLeft=last.offsets[i])
+ $('#back').disabled=!trail.length
+ scrollTo(0,last.y)
+}
+$('main').addEventListener('click',e=>{
+ if(e.target.closest('summary'))remember()
+},true)
+function go(s,l=L,scroll=true){
+ if(s===section&&l===L&&mode===-1&&$('main').children.length){
+ if(scroll)$('nav').scrollIntoView()
+ return
+ }
+ remember()
+ render(s,l,scroll)
+}
+function render(s,l,scroll){
+ L=l;section=s;mode=-1
+ $('#levels').innerHTML=levels.map((x,i)=>`<button aria-pressed="${L===i}" class="${L===i?'on':''}" onclick="go(section,${i},false)">${x}</button>`).join('')
+ $('#level').textContent=levels[L]
+ $('#subtitle').textContent=['Первые шаги в сослагательном наклонении','Выбор конструкции и времени','Сложные случаи и оттенки смысла'][L]
+ $('nav').innerHTML=labels.map((x,i)=>`<button aria-pressed="${s===i}" class="${s===i?'on':''}" onclick="go(${i})"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="${icons[i]}"/></svg>${x}</button>`).join('')
+ $('main').innerHTML=[theory,forms,practice][s]()
+ meter()
+ if(scroll)$('nav').scrollIntoView()
+}
+function start(m,review=false){
+ remember();render(2,L,true);mode=m
+ const all=questions(L,m).map((_,i)=>i)
+ queue=all.filter(i=>review?data.miss[id(m,i)]:!data.done[id(m,i)])
+ if(!queue.length)queue=all
+ index=0;show()
+}
+function story(){
+ let n=-1
+ return '<h3>'+names[L]+'</h3><div class="story" lang="fr">'+stories[L].replace(/\[.*?\]/g,()=>{
+ n++
+ let selected=queue.indexOf(n),current=n===queue[index],done=selected<0||selected<index||current&&answered
+ if(selected>=index&&!current)return answered?'<button disabled>'+(n+1)+' …</button>':button((n+1)+' …','jump('+selected+')','')
+ return `<button disabled class="${current?'current':'solved'}">${n+1} ${done?gaps[L][n][0]:'…'}</button>`
+ })+'</div>'
+}
+function jump(at){if(answered)return;remember();[queue[index],queue[at]]=[queue[at],queue[index]];show()}
+function show(){
+ answered=false
+ const [prompt,correct,choices]=questions(L,mode)[queue[index]]
+ let opts=[...choices]
+ for(let i=opts.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[opts[i],opts[j]]=[opts[j],opts[i]]}
+ $('main').innerHTML=`<div class="row"><span class="tag">${levels[L]} · ${blocks[mode]} · ${index+1} / ${queue.length}</span>${button('Все упражнения','go(2)','outline')}</div>
+ <div class="box">${mode===3?'<div id="story">'+story()+'</div>':''}
+ <p class="minor">${['Что выделено в предложении?','Выберите форму subjonctif présent.','Выберите особую форму subjonctif présent.','Выберите вариант для выделенного пропуска.'][mode]}</p>
+ <div class="fr">${prompt}</div><div class="choices">${opts.map(v=>button(v,'check(this)','')).join('')}</div>
+ <div role="status" id="feedback"></div></div>`
+ if(mode===3)$('main .minor').scrollIntoView({block:'start'})
+ else $('nav').scrollIntoView()
+}
+function check(el){
+ if(answered)return
+ let i=queue[index],k=id(mode,i),[,correct,,hint,line]=questions(L,mode)[i]
+ answered=el.textContent===correct
+ el.className=answered?'good':'bad'
+ el.disabled=true
+ if(answered){
+ data.done[k]=true
+ if(!$('.bad'))delete data.miss[k]
+ document.querySelectorAll('.choices button').forEach(b=>b.disabled=true)
+ if(mode===3)$('#story').innerHTML=story()
+ }else data.miss[k]=true
+ meter()
+ $('#feedback').className=answered?'good':'bad'
+ const explanation=answered&&mode===0&&L===0?comparison(i):
+ `<strong>${answered?'Верно!':'Пока неверно. Выберите другой вариант.'}</strong>${answered?'<p>'+line+'</p>':''}<p>${hint}</p>`
+ $('#feedback').innerHTML=explanation+(answered?button(index+1===queue.length?'Посмотреть результат':'Дальше →','next()'):'')
+ $('#feedback').scrollIntoView({block:answered&&mode===0&&!L?'start':'nearest'})
+}
+function next(){
+ if(!answered)return
+ remember()
+ if(++index<queue.length)return show()
+ const miss=count(mode,'miss')
+ $('main').innerHTML=`<div class="box a"><h2>Серия завершена</h2><p>Решено в этом разделе — ${count(mode)} из ${questions(L,mode).length}. ${miss?'Осталось повторить без подсказки — '+miss+'.':'Все ответы верны с первой попытки или уже отработаны.'}</p>
+ <div class="choices">${miss?button('Повторить ошибки','start('+mode+',true)'):''}${button('Все упражнения','go(2)','outline')}${mode<3?train(mode+1,blocks[mode+1]):''}</div></div>${mode===3?story():''}`
+ $('nav').scrollIntoView()
+}
+go(0,L,false)
+</script></html>
